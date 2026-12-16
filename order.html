@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Review your LuxEra cart and place your order on WhatsApp.">
+  <title>Your Order | LUXERA</title>
+  <script src="splash.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="splash-screen" aria-hidden="true">
+    <div class="splash-content">
+      <p class="splash-kicker">LUXERA ORIGINALS</p>
+      <div class="splash-wordmark">LUXERA<span>.</span></div>
+      <div class="splash-rule"><span></span></div>
+      <p class="splash-tagline">EVERYDAY STREETWEAR</p>
+    </div>
+    <p class="splash-edition">MADE FOR YOUR NEXT CHAPTER</p>
+  </div>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">LUXERA<span>.</span></a>
+    <nav>
+      <a href="index.html#product">Shop</a>
+      <a href="index.html#about">About</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="cart-link" href="order.html" aria-label="View cart">
+        Cart <span class="cart-count" aria-live="polite">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="order-page">
+    <div class="order-heading">
+      <p class="small-title">LUXERA CHECKOUT</p>
+      <h1>Your order</h1>
+      <p>Review your items, add your delivery details, and send your order to us on WhatsApp.</p>
+    </div>
+
+    <div class="order-layout">
+      <section class="order-panel" aria-labelledby="cart-heading">
+        <div class="order-panel-heading">
+          <h2 id="cart-heading">Your bag</h2>
+          <a href="index.html#product">Continue shopping</a>
+        </div>
+        <div id="cart-items" class="cart-items" aria-live="polite"></div>
+        <div class="cart-total">
+          <span>Subtotal</span>
+          <strong id="cart-subtotal">₦0</strong>
+        </div>
+        <p class="delivery-note">Delivery cost will be confirmed with you on WhatsApp.</p>
+      </section>
+
+      <section class="order-panel" aria-labelledby="details-heading">
+        <h2 id="details-heading">Delivery details</h2>
+        <form id="order-form">
+          <label for="customer-name">Full name</label>
+          <input id="customer-name" name="name" autocomplete="name" required>
+
+          <label for="customer-phone">Phone number</label>
+          <input id="customer-phone" name="phone" type="tel" autocomplete="tel" required>
+
+          <label for="customer-address">Delivery address</label>
+          <textarea id="customer-address" name="address" autocomplete="street-address" rows="3" required></textarea>
+
+          <label for="order-note">Order note <span>(optional)</span></label>
+          <textarea id="order-note" name="note" rows="3"></textarea>
+
+          <p id="order-message" class="order-message" role="status"></p>
+          <button id="submit-order" class="primary-button" type="submit">Send order on WhatsApp</button>
+          <p class="checkout-note">Your order opens in WhatsApp for you to review and send. No payment is taken on this website.</p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">LUXERA<span>.</span></a>
+        <p>Modern clothing for modern living.</p>
+      </div>
+      <div class="footer-column">
+        <h4>SHOP</h4>
+        <a href="index.html#product">Collection</a>
+        <a href="order.html">Order / Cart</a>
+      </div>
+      <div class="footer-column">
+        <h4>HELP</h4>
+        <a href="https://wa.me/message/G5TETTKMJAFDE1">Contact us</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 LUXERA. All Rights Reserved.</div>
+  </footer>
+
+  <a class="chat-float" href="https://wa.me/message/G5TETTKMJAFDE1" target="_blank" rel="noopener noreferrer">
+    <span class="chat-icon" aria-hidden="true">W</span>
+    <span>Chat with us</span>
+  </a>
+
+  <script src="shop.js" defer></script>
+</body>
+</html>
